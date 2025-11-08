@@ -73,6 +73,7 @@
 		            foreach($response as $row){
 		            	$_SESSION["user_id"] = $row['user_id']; /* userid of the user */
 		            	$_SESSION["username"] = $row['f_name'];
+						$_SESSION["email"] = $row['username'];
 		            	$_SESSION["user_role"] = 'user'; /* for user */
 		            }
 		            
